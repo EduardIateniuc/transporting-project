@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.transporting2.controllers.ContractController">
+    <ComboBox fx:id="selectDriversName"/>
+    <ComboBox fx:id="selectClientsName"/>
+    <ComboBox fx:id="selectRoutesName"/>
+    <ComboBox fx:id="selectBranchesName"/>
+    <Button text="Save Contract" fx:id="saveContract"/>
+</VBox>

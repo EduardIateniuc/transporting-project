@@ -1,0 +1,83 @@
+.button {
+    -fx-background-color: #fff;  /* Цвет фона кнопки */
+    -fx-text-fill: #4a4a4a; /* Цвет текста */
+    -fx-padding: 20px 20px;
+    -fx-margin-left: 50px;
+    -fx-font-size: 16px;            /* Размер шрифта */
+    -fx-border-radius: 40px;         /* Радиус границ */
+    -fx-background-radius: 5px;     /* Радиус фона */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 20, 0.3, 0, 0);  /* Добавление более сильной и размытой тени при наведении */
+    -fx-transition: all 0.00001s ease-in-out;  /* Плавный переход */
+}
+
+.button:hover {
+    -fx-scale-x: 1.015;  /* Увеличение по оси X */
+    -fx-scale-y: 1.015;  /* Увеличение по оси Y */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 20, 0.3, 0, 0);  /* Добавление более сильной и размытой тени при наведении */
+}
+
+.grid-pane {
+    -fx-padding: 30px;
+    -fx-hgap: 30;
+    -fx-vgap: 30;
+}
+
+.background-image {
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: cover;
+}
+
+.about-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0; /* убираем внутренний отступ */
+}
+
+.about-button:hover {
+    -fx-text-fill: #007bff; /* цвет текста при наведении */
+}
+
+/* styles.css */
+.menu-bar {
+    -fx-background-color: #333333; /* Цвет фона */
+    -fx-text-fill: white; /* Цвет текста */
+}
+
+.menu-bar .menu {
+    -fx-text-fill: white; /* Цвет текста пунктов меню */
+}
+
+.menu-bar .menu .menu-item {
+    -fx-text-fill: white; /* Цвет текста пунктов меню */
+}
+
+.menu-bar .menu .menu-item:hover {
+    -fx-background-color: #666666; /* Цвет фона при наведении */
+}
+
+
+/* styles.css */
+
+.menu-bar {
+    -fx-background-color: #333;
+    -fx-padding: 10;
+}
+
+.menu {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.menu-item {
+    -fx-text-fill: #ddd;
+}
+
+.menu:hover {
+    -fx-background-color: #444;
+}
+
+.menu-item:hover {
+    -fx-background-color: #555;
+    -fx-text-fill: white;
+}

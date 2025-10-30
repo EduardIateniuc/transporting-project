@@ -1,0 +1,24 @@
+[
+  {"id":1,"name":"USA to Canada","countryFrom":"USA","countryTo":"Canada","typeOfCargo":"electronics","cargoWeight":5000,"distance":2000,"price":1500},
+  {"id":2,"name":"Russia to Germany","countryFrom":"Russia","countryTo":"Germany","typeOfCargo":"automobiles","cargoWeight":3000,"distance":2500,"price":2000},
+  {"id":3,"name":"China to India","countryFrom":"China","countryTo":"India","typeOfCargo":"automobiles","cargoWeight":7000,"distance":3000,"price":1800},
+  {"id":4,"name":"Brazil to Argentina","countryFrom":"Brazil","countryTo":"Argentina","typeOfCargo":"furniture","cargoWeight":10000,"distance":1500,"price":1200},
+  {"id":5,"name":"Australia to New Zealand","countryFrom":"Australia","countryTo":"New Zealand","typeOfCargo":"electronics","cargoWeight":8000,"distance":2500,"price":1300},
+  {"id":6,"name":"UK to France","countryFrom":"UK","countryTo":"France","typeOfCargo":"fruits","cargoWeight":6000,"distance":500,"price":1100},
+  {"id":7,"name":"Spain to Italy","countryFrom":"Spain","countryTo":"Italy","typeOfCargo":"automobiles","cargoWeight":9000,"distance":1000,"price":1400},
+  {"id":8,"name":"Japan to South Korea","countryFrom":"Japan","countryTo":"South Korea","typeOfCargo":"electronics","cargoWeight":4000,"distance":800,"price":1600},
+  {"id":9,"name":"India to China","countryFrom":"India","countryTo":"China","typeOfCargo":"electronics","cargoWeight":12000,"distance":3500,"price":1700},
+  {"id":10,"name":"Canada to USA","countryFrom":"Canada","countryTo":"USA","typeOfCargo":"furniture","cargoWeight":15000,"distance":4000,"price":2000},
+
+    {"id":11,"name":"Germany to France","countryFrom":"Germany","countryTo":"France","typeOfCargo":"automobiles","cargoWeight":4000,"distance":800,"price":1600},
+    {"id":12,"name":"Italy to Spain","countryFrom":"Italy","countryTo":"Spain","typeOfCargo":"electronics","cargoWeight":6000,"distance":1000,"price":1400},
+    {"id":13,"name":"USA to Mexico","countryFrom":"USA","countryTo":"Mexico","typeOfCargo":"fruits","cargoWeight":7000,"distance":2000,"price":1700},
+    {"id":14,"name":"Canada to Japan","countryFrom":"Canada","countryTo":"Japan","typeOfCargo":"furniture","cargoWeight":9000,"distance":3000,"price":1800},
+    {"id":15,"name":"China to Australia","countryFrom":"China","countryTo":"Australia","typeOfCargo":"electronics","cargoWeight":12000,"distance":4000,"price":2000},
+    {"id":16,"name":"Brazil to UK","countryFrom":"Brazil","countryTo":"UK","typeOfCargo":"automobiles","cargoWeight":15000,"distance":5000,"price":2200},
+    {"id":17,"name":"Argentina to Russia","countryFrom":"Argentina","countryTo":"Russia","typeOfCargo":"electronics","cargoWeight":8000,"distance":3500,"price":1900},
+    {"id":18,"name":"South Korea to China","countryFrom":"South Korea","countryTo":"China","typeOfCargo":"fruits","cargoWeight":10000,"distance":2000,"price":1800},
+    {"id":19,"name":"India to Brazil","countryFrom":"India","countryTo":"Brazil","typeOfCargo":"automobiles","cargoWeight":6000,"distance":6000,"price":2100},
+    {"id":20,"name":"New Zealand to USA","countryFrom":"New Zealand","countryTo":"USA","typeOfCargo":"furniture","cargoWeight":5000,"distance":7000,"price":2300}
+  ]
+

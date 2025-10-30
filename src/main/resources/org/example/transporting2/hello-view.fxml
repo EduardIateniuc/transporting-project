@@ -1,0 +1,26 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableView?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.transporting2.controllers.DriverController">
+    <MenuBar fx:id="menuBar">
+        <Menu text="File">
+            <MenuItem fx:id="newItem" text="New"/>
+            <MenuItem fx:id="openItem" text="Open"/>
+            <MenuItem fx:id="saveItem" text="Save"/>
+            <MenuItem fx:id="exitItem" text="Exit"/>
+        </Menu>
+        <Menu text="Edit">
+            <MenuItem fx:id="addItem" text="Add"/>
+            <MenuItem fx:id="editItem" text="Edit"/>
+            <MenuItem fx:id="deleteItem" text="Delete"/>
+        </Menu>
+        <Menu text="View">
+            <MenuItem fx:id="viewCards" text="Driver Cards"/>
+        </Menu>
+    </MenuBar>
+    <TableView fx:id="tableView">
+
+    </TableView>
+</VBox>
